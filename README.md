@@ -94,4 +94,4 @@ On Oct 16, 2026, `SHA256SUMS.txt` verified, and `verify_ledger.py` was run twice
 - **This is a beta, by its own account.** It learns letter patterns and reaches word-like and phrase-like speech, not real conversation. The signing key lives in the same page as the seed, so the signatures show the idea, not hardened security. One seed per browser, adults only.
 - **One seed, one owner, one afternoon, about 50 minutes.** Nothing has been independently reproduced.
 
-Apache-2.0. See `LICENSE` and `NOTICE`.
+Business Source License 1.1. Licensor: Soulshine. Non-production use is free; production use requires a commercial license from the Licensor. On 2030-12-25 the work converts to the Apache License, Version 2.0. Copies published before 2026-12-25 remain available under Apache-2.0 as published. See `LICENSE` and `NOTICE`.
